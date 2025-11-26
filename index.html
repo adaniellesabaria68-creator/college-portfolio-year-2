@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Portfolio</div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="intro" class="hero animate-on-scroll">
+        <div class="hero-content">
+            <h1>Hello, I'm <span id="typed-name" class="animated-name">Adanielle,Sabaria</span></h1>
+            <p>2nd Year College | Passionate About Web Development | Consistently Building Websites</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/adavenielle/" class="fab fa-linkedin"></a>
+                <a href="https://github.com/adaniellesabaria68-creator" class="fab fa-github"></a>
+                <a href="https://www.facebook.com/adanielle.sabaria.2025" class="fab fa-facebook"></a>
+            </div>
+            <button onclick="scrollToSection('about')">Explore My Work</button>
+        </div>
+        <div class="hero-image">
+            <img src="images/My_Profile.jpg" alt="Profile Photo">
+        </div>
+    </section>
+
+    <section id="about" class="animate-on-scroll">
+        <div class="container">
+            <div class="about-content">
+                <img src="images/about-me.jpg" alt="About Me Image" class="about-img">
+                <div>
+                    <h2 class="fade-in-text">About Me</h2>
+                    <p>I am a 2nd-year IT student focused on continuous growth in programming and web development. I consistently invest time each day to strengthen my skills, explore new technologies, and build real projects that help me improve my problem-solving abilities. My goal is to become a skilled and reliable web developer while continuously advancing my knowledge as I grow in the IT field.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="animate-on-scroll">
+        <div class="container">
+            <h2 class="fade-in-text">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill"><i class="fab fa-html5"></i> HTML</div>
+                <div class="skill"><i class="fab fa-css3-alt"></i> CSS</div>
+                <div class="skill"><i class="fab fa-js-square"></i> JavaScript</div>
+                <div class="skill"><i class="fab fa-laravel"></i> Laravel</div>
+                <div class="skill"><i class="fas fa-database"></i>MySQL</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="animate-on-scroll">
+        <div class="container">
+            <h2 class="fade-in-text">My Projects</h2>
+            <div class="project-grid">
+                <div class="project">
+                    <img src="images/My-first-github.jpg" alt="Project 2">
+                    <h3>Portfolio App</h3>
+                    <p>I now have two GitHub accounts to showcase my growth as a developer.
+                       This repository demonstrates my latest project, where I successfully
+                       built a CRUD application connected to a database using Laravel. My 
+                       previous projects reflect my consistent learning and progress in programming, 
+                       and this new project shows my ability to apply concepts independently, beyond following tutorials.</p>
+                    <a href="https://github.com/Adanskie" target="_blank">View Live <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="animate-on-scroll">
+        <div class="container">
+            <h2 class="fade-in-text">Testimonials</h2>
+            <div class="testimonial">
+                <img src="images/student-client-1.jpg" alt="Client Photo" class="testimonial-img">
+                <p>"Delivers quality results even under pressure—reliable and easy to work with."</p>
+                <cite>- Student Client, Albert Dailo</cite>
+            </div>
+            <div class="testimonial">
+                <img src="images/student-client-2.jpg" alt="Client Photo" class="testimonial-img">
+                <p>"Creative and efficient—great to work with."</p>
+                <cite>- Another Student Client, Khrismark Roxell Tineo Idpalina</cite>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="animate-on-scroll">
+        <div class="container">
+            <h2 class="fade-in-text">Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Adanielle Sabaria All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
